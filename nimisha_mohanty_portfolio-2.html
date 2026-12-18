@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Nimisha Mohanty — aspiring Data Scientist working across machine learning, AI and data-driven applications." />
+  <title>Nimisha Mohanty | Data Science & AI Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080b14;--panel:#101626;--panel2:#131d31;--text:#eef3ff;--muted:#a2aec5;--line:rgba(173,190,225,.14);--cyan:#69e0e5;--violet:#a78bfa;--green:#9ce6bd;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(92,74,180,.17),transparent 34%),radial-gradient(ellipse at 5% 30%,rgba(44,173,183,.10),transparent 30%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+    nav{position:sticky;top:0;z-index:10;background:rgba(8,11,20,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 19px "Space Grotesk";letter-spacing:-.5px}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--cyan)}.menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 11px;border-radius:9px}
+    .hero{padding:105px 0 85px;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;min-height:610px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(105,224,229,.25);background:rgba(105,224,229,.07);color:var(--cyan);padding:7px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;letter-spacing:-1.2px}h1{font-size:clamp(42px,6vw,70px);margin:24px 0 18px}h1 .accent{background:linear-gradient(100deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:17px;color:var(--muted);max-width:640px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:11px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}.primary{background:linear-gradient(110deg,#65dbe0,#9b8cf4);color:#071019;border:0}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .hero-card{position:relative;padding:28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(23,34,57,.94),rgba(13,19,33,.94));box-shadow:0 24px 80px rgba(0,0,0,.25);overflow:hidden}
+    .hero-card:before{content:"";position:absolute;width:210px;height:210px;right:-85px;top:-90px;border-radius:50%;background:rgba(105,224,229,.13);filter:blur(2px)}
+    .avatar{width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,#5bd9df,#9e83f2);display:grid;place-items:center;color:#08101b;font:700 30px "Space Grotesk";margin-bottom:22px}
+    .mini-label{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.3px}.hero-card h3{font-size:23px;margin:7px 0 5px}.hero-card p{color:var(--muted);font-size:13px;margin:0}.statrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}.stat{padding:14px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.025)}.stat strong{display:block;font:600 21px "Space Grotesk";color:var(--cyan)}.stat span{font-size:11px;color:var(--muted)}
+    section{padding:78px 0;border-top:1px solid var(--line)}.section-tag{font-size:11px;color:var(--cyan);font-weight:700;letter-spacing:1.7px;text-transform:uppercase}.section-title{font-size:clamp(30px,4vw,43px);margin:10px 0 13px}.section-intro{max-width:690px;color:var(--muted);margin:0 0 34px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.panel{background:linear-gradient(145deg,rgba(18,27,45,.95),rgba(13,19,32,.95));border:1px solid var(--line);border-radius:18px;padding:25px}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:16px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.025)}.fact small{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}.fact strong{font-size:14px}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3{font-size:17px;margin:0 0 15px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:12px;color:#d8e2f7;border:1px solid var(--line);background:rgba(255,255,255,.035);padding:7px 10px;border-radius:8px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{padding:23px;border-radius:17px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(19,29,49,.9),rgba(12,18,31,.9));display:flex;flex-direction:column;min-height:235px}.project-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.project-num{font:600 12px "Space Grotesk";color:var(--cyan)}.project h3{font-size:21px;margin:17px 0 9px}.project p{font-size:13px;color:var(--muted);margin:0 0 18px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-size:10px;color:#b9c7e0;background:rgba(167,139,250,.09);border:1px solid rgba(167,139,250,.18);padding:5px 8px;border-radius:6px}
+    .research{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.research h3{font-size:22px;margin:8px 0}.research .paper{color:var(--muted);font-size:13px}.pill{white-space:nowrap;color:var(--green);border:1px solid rgba(156,230,189,.25);background:rgba(156,230,189,.07);padding:7px 10px;border-radius:99px;font-size:11px}
+    .timeline{display:grid;gap:14px}.timeline-item{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:19px 0;border-bottom:1px solid var(--line)}.timeline-item:last-child{border:0}.timeline-item .when{color:var(--cyan);font-size:12px;font-weight:700}.timeline-item h3{font-size:17px;margin:0 0 6px}.timeline-item p{font-size:13px;color:var(--muted);margin:0}
+    .contactbox{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:32px;border-radius:20px;border:1px solid rgba(105,224,229,.2);background:linear-gradient(110deg,rgba(105,224,229,.09),rgba(167,139,250,.10))}.contactbox h2{font-size:30px;margin:0 0 9px}.contactbox p{color:var(--muted);margin:0}.contactlinks{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:28px 0;color:var(--muted);font-size:12px}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 60px;gap:35px}.hero-card{max-width:500px}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 22px;background:#0c1220;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}.navlinks.open{display:flex}.menu{display:block}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.skills,.projects{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.timeline-item{grid-template-columns:1fr;gap:5px}.research,.contactbox{grid-template-columns:1fr;display:grid}.contactbox{padding:24px}.contactlinks .btn{flex:1}.hero{min-height:unset}}
+  </style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="brand" href="#home">NM<span>.</span></a><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div><button class="menu" onclick="document.getElementById('navlinks').classList.toggle('open')">Menu</button></div></nav>
+<main>
+  <header class="wrap hero" id="home">
+    <div><div class="eyebrow"><span class="dot"></span> Open to opportunities</div>
+      <h1>Hi, I'm Nimisha.<br><span class="accent">I turn data into impact.</span></h1>
+      <p class="lead">Aspiring Data Scientist with a Computer Science background and a strong interest in machine learning, artificial intelligence, and building practical, data-driven solutions.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+    <aside class="hero-card"><div class="avatar">NM</div><div class="mini-label">Career focus</div><h3>Data Science & AI</h3><p>Machine Learning · Predictive Analytics · Explainable AI</p><div class="statrow"><div class="stat"><strong>AI + ML</strong><span>Core interest</span></div><div class="stat"><strong>Research</strong><span>Published work</span></div><div class="stat"><strong>Python</strong><span>Programming</span></div><div class="stat"><strong>Projects</strong><span>Applied learning</span></div></div></aside>
+  </header>
+
+  <section id="about"><div class="wrap"><div class="section-tag">01 / About me</div><h2 class="section-title">Curious by nature. Data-driven by design.</h2>
+    <div class="about-grid"><div class="panel"><p>I am a final-year B.Tech Computer Science and Engineering student at Balasore College of Engineering and Technology, interested in using data and intelligent systems to solve real-world problems. I enjoy working across the machine-learning lifecycle—from preparing data and building predictive models to developing applications that make results useful. I am currently focused on growing into a Data Scientist and exploring the intersection of AI, machine learning, and explainability.</p></div>
+      <div class="facts"><div class="fact"><small>Education</small><strong>B.Tech, Computer Science & Engineering</strong></div><div class="fact"><small>Institution</small><strong>Balasore College of Engineering and Technology</strong></div><div class="fact"><small>Primary goal</small><strong>Data Scientist</strong></div><div class="fact"><small>Based in</small><strong>Odisha, India</strong></div></div></div>
+  </div></section>
+
+  <section id="skills"><div class="wrap"><div class="section-tag">02 / Toolkit</div><h2 class="section-title">Technical skills</h2><p class="section-intro">Tools and technologies I have used or studied through coursework and project work.</p>
+    <div class="skills">
+      <div class="panel"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">SQL</span></div></div>
+      <div class="panel"><h3>Data & Analytics</h3><div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Data Cleaning</span><span class="chip">Data Visualization</span></div></div>
+      <div class="panel"><h3>AI & Machine Learning</h3><div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Predictive Modeling</span><span class="chip">NLP</span><span class="chip">Deep Learning</span><span class="chip">Explainable AI</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap"><div class="section-tag">03 / Selected work</div><h2 class="section-title">Projects that turn ideas into systems.</h2><p class="section-intro">A selection of academic and practical projects across healthcare AI, sustainability analytics, and machine learning.</p>
+    <div class="projects">
+      <article class="project"><div class="project-top"><span class="project-num">PROJECT 01</span><span class="tag">Research / Capstone</span></div><h3>Explainable GAT for EHR Risk Prediction</h3><p>Developing an explainable Graph Attention Network approach for electronic health record analysis and clinical risk prediction, with an emphasis on interpretable patient-risk insights.</p><div class="tags"><span class="tag">Python</span><span class="tag">Graph Attention Networks</span><span class="tag">Clinical NLP</span><span class="tag">Explainable AI</span></div></article>
+      <article class="project"><div class="project-top"><span class="project-num">PROJECT 02</span><span class="tag">Hackathon</span></div><h3>ESG GeoWatch</h3><p>A location-based ESG monitoring and reporting platform concept that supports subsidiary data submission, evidence uploads, validation, review, and consolidated sustainability reporting.</p><div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">SQLite</span><span class="tag">Data Validation</span></div></article>
+      <article class="project"><div class="project-top"><span class="project-num">PROJECT 03</span><span class="tag">Machine Learning</span></div><h3>Bug Priority Prediction System</h3><p>A machine-learning application designed to classify software bug priority from issue descriptions and support more consistent bug triage and fix recommendations.</p><div class="tags"><span class="tag">Python</span><span class="tag">TF-IDF</span><span class="tag">Linear SVC</span><span class="tag">Flask</span></div></article>
+      <article class="project"><div class="project-top"><span class="project-num">PROJECT 04</span><span class="tag">Research</span></div><h3>UAV Detection Under Interference</h3><p>Co-authored research on a novel machine-learning-based framework for UAV detection under interference, with a focus on enhancing safety and security.</p><div class="tags"><span class="tag">Machine Learning</span><span class="tag">UAV Detection</span><span class="tag">Research</span></div></article>
+      <article class="project"><div class="project-top"><span class="project-num">PROJECT 05</span><span class="tag">Internship Projects</span></div><h3>Predictive ML Applications</h3><p>Built practice projects during an InterPe internship, including car price prediction, IPL team winning prediction, spam email detection, breast cancer prediction, and diabetes prediction.</p><div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Classification</span><span class="tag">Regression</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="research"><div class="wrap"><div class="section-tag">04 / Research</div><h2 class="section-title">Research & publication</h2>
+    <div class="panel research"><div><div class="mini-label">Co-authored research paper</div><h3>A Novel Machine Learning Based Framework for UAV Detection under Interference to Enhance Safety and Security</h3><div class="paper">Published research with two co-authors. Add the publication venue, year, DOI, and paper link here when available.</div></div><span class="pill">Published</span></div>
+  </div></section>
+
+  <section id="experience"><div class="wrap"><div class="section-tag">05 / Experience & learning</div><h2 class="section-title">Learning through building.</h2>
+    <div class="panel timeline">
+      <div class="timeline-item"><div class="when">Internship</div><div><h3>Machine Learning Intern — InterPe</h3><p>Completed a project-based internship involving predictive modeling and classification tasks, including car price, IPL outcome, spam email, breast cancer, and diabetes prediction projects.</p></div></div>
+      <div class="timeline-item"><div class="when">Certification</div><div><h3>Artificial Intelligence and Machine Learning — Accenture</h3><p>Completed an AI and machine learning learning program.</p></div></div>
+      <div class="timeline-item"><div class="when">Additional learning</div><div><h3>Technical workshops & courses</h3><p>Additional learning includes Big Data topics, a MERN stack workshop, Introduction to AI, and leadership-skills learning.</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="contactbox"><div><div class="section-tag">06 / Contact</div><h2>Let's connect and build something meaningful.</h2><p>Interested in Data Science, Machine Learning, and AI opportunities.</p></div><div class="contactlinks"><a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/YOUR-GITHUB" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></div></section>
+</main>
+<footer><div class="wrap footerin"><span>© <span id="year"></span> Nimisha Mohanty</span><span>Designed with curiosity · Built for opportunities</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));</script>
+</body>
+</html>
